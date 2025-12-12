@@ -1,0 +1,71 @@
+.brand-img {
+  max-width: 100px;
+}
+
+.finance-container {
+  max-width: 500px;
+  border-radius: 0 0 70px 0;
+}
+
+.company-img {
+  margin-left: -15px;
+}
+
+.solutions {
+  background: #0b0667;
+  border-radius: 0 70px 0 70px;
+}
+.awards-container {
+  background: #d3e0e2;
+  * {
+    text-decoration: none;
+  }
+  .award-item {
+    transition: all 0.3s ease-in-out;
+  }
+  .award-item:nth-child(odd) {
+    transform: translateY(50px);
+  }
+  .award-item:hover {
+    transform: scale(1.04);
+  }
+  .award-item:nth-child(odd):hover {
+    transform: scale(1.04) translateY(50px);
+  }
+}
+
+@media screen and (max-width: 991px) {
+  .awards-container .award-item:nth-child(odd) {
+    transform: translateY(0);
+  }
+  .awards-container .award-item:nth-child(odd):hover {
+    transform: scale(1.04) translateY(0px);
+  }
+}
+
+.accordion-button::after {
+  content: "+";
+  background-image: none;
+}
+.accordion-button:not(.collapsed)::after {
+  content: "-";
+  background-image: none;
+}
+
+footer {
+  background: #0b0667;
+}
+
+.gradienter {
+  position: absolute;
+  width: 100%;
+  bottom: 0;
+  height: 1px;
+  background: #ffffff;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.5) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+}
